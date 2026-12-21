@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Optional. yfinance is an unofficial Yahoo Finance reader: personal use only, check Yahoo's terms.
+-r requirements.txt
+yfinance>=0.2.50

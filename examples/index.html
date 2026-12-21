@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>MARKET TERMINAL (sample)</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="terminal.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="mono" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 -0.2126 -0.7152 -0.0722 0 1" result="ink"/><feComponentTransfer in="ink" result="cut"><feFuncA type="linear" slope="12" intercept="-0.6"/></feComponentTransfer><feComposite in="cut" in2="SourceGraphic" operator="in"/></filter>
+  <filter id="lift" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="#000" flood-opacity=".6"/></filter>
+</svg>
+<div id="screen">
+  <header id="top">
+    <span class="brand">MARKET TERMINAL</span>
+    <span id="view-title" class="view-title"></span>
+    <span id="date" class="date"></span>
+    <span class="sample-badge">SAMPLE DATA</span>
+    <nav id="tabs"></nav>
+    <span id="clock" class="clock"></span>
+  </header>
+  <main id="view"></main>
+</div>
+<script src="sessions.js"></script>
+<script src="globe.js"></script>
+<script src="config.js"></script>
+<script src="terminal.js"></script>
+</body>
+</html>

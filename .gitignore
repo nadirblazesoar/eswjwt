@@ -1,0 +1,14 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+node_modules/
+.DS_Store
+*.log
+# Logo images are trademarks: keep them local, never commit them.
+examples/logos/
+# Secrets and local environments
+.env
+*.env
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+env.yaml
